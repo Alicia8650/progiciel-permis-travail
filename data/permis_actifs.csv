@@ -1,0 +1,3 @@
+id,zone_id,activites,date_debut,date_fin,statut,responsable
+DEMO-001,3,Maintenance,2026-11-24,2026-11-25,En cours,Technicien de demonstration
+DEMO-002,1,Nettoyage,2026-11-24,2026-11-24,En cours,Operateur de demonstration

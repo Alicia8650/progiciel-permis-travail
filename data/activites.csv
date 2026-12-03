@@ -1,0 +1,11 @@
+id,nom,description
+1,Nettoyage,Nettoyage industriel des zones et des equipements
+2,Maintenance,Maintenance mecanique et electrique des equipements
+3,Travaux electriques,Interventions sur installations electriques
+4,Travaux a chaud,"Soudure, meulage et tout point chaud"
+5,Levage et manutention,Levage de charges et manutention mecanisee
+6,Travail en hauteur,Travaux a plus de deux metres du sol
+7,Espace confine,"Penetration dans les cuves, silos et fosses"
+8,Zone ATEX,Interventions en atmosphere explosive
+9,Produits dangereux,Manipulation de produits chimiques et carburants
+10,Systemes sous pression,Interventions sur les equipements sous pression

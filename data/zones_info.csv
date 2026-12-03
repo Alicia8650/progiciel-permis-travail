@@ -1,0 +1,7 @@
+nom,description,caracteristiques,niveau_dangerosite,id
+Zone de stockage,Stockage des matieres premieres en vrac et en sacs,"Poussieres de produits pulverulents, circulation d engins",Eleve,1
+Atelier de production,Ligne de transformation principale,"Machines tournantes, bruit, chaleur",Eleve,2
+Atelier de maintenance,Interventions mecaniques et electriques,"Energies residuelles, outillage lourd",Moyen,3
+Zone de conditionnement,Ensachage et stockage des produits finis,"Manutention, poussiere residuelle",Moyen,4
+Zone des utilites,"Chaufferie, groupe froid et cuve de carburant","Systemes sous pression, risque incendie",Tres eleve,5
+Zone administrative,Bureaux et locaux du personnel,Risques courants de bureau,Faible,6
