@@ -1,0 +1,4 @@
+numero,travaux,risques,consequences,criticite,evaluation,mesures_prevention,travaux_incompatibles
+5.1,Systemes sous pression,Eclatement d un equipement sous pression,"Blessures graves, deces",20,Risque extreme,"Depressurisation complete, epreuve avant remise en service",Travaux a chaud
+5.2,Produits dangereux,Fuite de carburant,"Incendie, pollution",12,Risque eleve,"Bac de retention, kit anti pollution, permis specifique",Travaux a chaud
+5.3,Espace confine,Atmosphere appauvrie en oxygene,Asphyxie,15,Risque eleve,"Detection gaz, ventilation, surveillant a l exterieur",Travaux electriques

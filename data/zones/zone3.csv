@@ -1,0 +1,4 @@
+numero,travaux,risques,consequences,criticite,evaluation,mesures_prevention,travaux_incompatibles
+3.1,Maintenance,Remise sous tension intempestive,"Electrocution, brulures",10,Risque eleve,Procedure de consignation avec cadenas personnel,Travaux electriques
+3.2,Levage et manutention,Basculement de charge lourde,Ecrasement,8,Risque modere,"Accessoires de levage controles, jamais sous la charge",Travail en hauteur
+3.3,Travail en hauteur,Chute de hauteur,"Fractures, deces",12,Risque eleve,"Harnais et point d ancrage verifie, echafaudage conforme",Levage et manutention

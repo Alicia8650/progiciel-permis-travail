@@ -1,0 +1,4 @@
+numero,travaux,risques,consequences,criticite,evaluation,mesures_prevention,travaux_incompatibles
+2.1,Maintenance,Contact avec une piece en rotation,"Blessures graves, amputation",12,Risque eleve,Consignation et verification d absence d energie,Nettoyage
+2.2,Travaux a chaud,Projection d etincelles,"Brulures, depart de feu",9,Risque modere,"Permis de feu, extincteur a portee, surveillance apres travaux",Produits dangereux
+2.3,Travaux electriques,Electrisation,Electrocution,10,Risque eleve,"Habilitation electrique, consignation, EPI adaptes",Nettoyage

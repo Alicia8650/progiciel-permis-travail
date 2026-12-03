@@ -1,0 +1,4 @@
+numero,travaux,risques,consequences,criticite,evaluation,mesures_prevention,travaux_incompatibles
+6.1,Travaux electriques,Court circuit sur armoire electrique,"Brulures, coupure generale",6,Risque modere,Intervention par personnel habilite uniquement,Nettoyage
+6.2,Nettoyage,Glissade sur sol mouille,"Entorses, fractures",4,Risque faible,"Signalisation du sol mouille, chaussures adaptees",Travaux electriques
+6.3,Maintenance,Chute d objets depuis les faux plafonds,Traumatisme cranien,6,Risque modere,"Casque, zone balisee sous l intervention",Nettoyage

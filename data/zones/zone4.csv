@@ -1,0 +1,4 @@
+numero,travaux,risques,consequences,criticite,evaluation,mesures_prevention,travaux_incompatibles
+4.1,Nettoyage,Inhalation de poussieres,Affections respiratoires,6,Risque modere,"Masque adapte, aspiration a la source",Travaux a chaud
+4.2,Levage et manutention,Collision engin pieton,Blessures graves,9,Risque modere,"Plan de circulation, allées pietonnes materialisees",Maintenance
+4.3,Maintenance,Troubles musculosquelettiques,"Lombalgies, arrets de travail",6,Risque modere,"Aides mecaniques, rotation des taches",Nettoyage
